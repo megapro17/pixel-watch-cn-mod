@@ -44,6 +44,7 @@
 - [`docs/TROUBLESHOOTING.md`](docs/TROUBLESHOOTING.md) — таблица ошибок из логов
   и их причин/решений.
 - [`docs/CREDITS.md`](docs/CREDITS.md) — источники и вдохновение.
+- [`docs/IMPROVEMENTS.md`](docs/IMPROVEMENTS.md) — что ещё можно улучшить в патчах и приоритеты.
 
 ## Состав репозитория
 
