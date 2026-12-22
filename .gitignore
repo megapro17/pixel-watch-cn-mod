@@ -1,0 +1,20 @@
+# Secrets / private keys — NEVER commit
+keys/
+credentials.txt
+*.p12
+*.jks
+*.keystore
+
+# Large upstream binaries and working/decoded trees
+original/
+work/
+build/
+evidence/
+vendor/
+notes/
+*.apk
+*.idsig
+
+# Python
+__pycache__/
+*.pyc
