@@ -145,14 +145,16 @@ Watch App общается с часами **через `.cn`**, а не чер�
   `.cn` не запущен → `GmsClient: unable to connect ... API_UNAVAILABLE`;
   `WearInit` не находит config → `RootViewModel` считает `Paired watch: false`
   и открывает welcome/setup; синхронно приходит уведомление «настроить часы».
-  - `CnStarter` в `RootActivity.onCreate`/`onResume` стартует `.cn`
+  - `CnStarter` в `DenaliApplication.onCreate` (ранний старт, до UI) и
+    `RootActivity.onCreate`/`onResume` стартует `.cn`
     (`startService`; fallback `startActivity` LauncherActivity с action
     `pwcn.UNSTOP`, которая в `.cn` просто `finish()`);
   - `jgi.c` всегда сбрасывает setup-flow (`jgt.a`), поэтому даже если конфиг
     ещё не успел прийти, приложение остаётся на главном экране, а затем
     обновляется на «Подключено» после появления watch config.
-  - Проверено cold-start с `am force-stop` обоих пакетов: UI показывает
-    подключённые часы, заряд, `Циферблаты`, `Настройки`.
+  - Проверено cold-start с `am force-stop` обоих пакетов и после перезагрузки
+    устройства (запуск только Watch App первым): UI показывает подключённые
+    часы, заряд, `Циферблаты`, `Настройки`; persistent-процесс не падает.
 
 ## 4. Ключевые открытия reverse-engineering
 

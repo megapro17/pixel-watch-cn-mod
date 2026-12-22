@@ -18,7 +18,7 @@
 | Приложение | Пакет | Версия | SHA-256 |
 |---|---|---|---|
 | Wear OS by Google (CN) | `com.google.android.wearable.app.cn` | `2.68.201.724051215.le` (vc `765295463`) | `c9b95dc9abe5428638ad56fc06e1bbe958bc208f292879f80826b7ae25a8df2a` |
-| Google Pixel Watch | `com.google.android.apps.wear.companion` | `5.2.0.1030635967` (vc `331805907`) | `54d068663cefa254324352367312ee5b77e0a0e292a607211a7de2763ad57bc7` |
+| Google Pixel Watch | `com.google.android.apps.wear.companion` | `5.2.0.1030635967` (vc `331805907`) | `d5124c13c06ffb229b1f188eba530b0e5cc91046a8f29efd3c40c131a1c4b67c` |
 
 Оба APK подписаны одним PKCS12-ключом сгенерированным локально ключом (alias `pixelwatch-cn`):
 

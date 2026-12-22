@@ -640,6 +640,10 @@ Watch App `54d068...`), зачем он нужен, что было до нег�
 
 - **Файлы:**
   - `smali_classes5/pwcn/CnStarter.smali` (`patches/smali/watch/pwcn/CnStarter.smali`);
+  - `smali_classes2/com/google/android/apps/wear/companion/core/application/DenaliApplication.smali`:
+    - в `onCreate` (два места, рядом с `RestoreRpcProbe.start(Context)`) —
+      `invoke-static {v0}, Lpwcn/CnStarter;->start(Landroid/content/Context;)V`;
+    - это запускает `.cn` максимально рано, ещё до инициализации UI;
   - `smali_classes2/com/google/android/apps/wear/companion/core/application/RootActivity.smali`:
     - в `onCreate` после `invoke-super` — `invoke-static {p0}, Lpwcn/CnStarter;->start(Landroid/content/Context;)V`;
     - в `onResume` после `invoke-super` — тот же вызов.
